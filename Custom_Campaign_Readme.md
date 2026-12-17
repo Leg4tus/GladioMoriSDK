@@ -93,6 +93,7 @@
 		- Type of the texture: Select mod if the texture is loaded through mods
 		- Image texture:
 			- Instead of providing the name of a texture, you can add the texture here and it will be provided as a part of the campaign file
+			- Make sure to give the image "Read/Write" permissions in unity or the build will fail
 
 EquipmentPosition:
 - HandLeft = 0
